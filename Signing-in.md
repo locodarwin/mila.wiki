@@ -1,4 +1,4 @@
-Mila has no passwords. You sign in with a link sent to your email, or with a passkey on a device you have set up.
+Mila has no passwords. You sign in with a link sent to your email, with a passkey on a device you have set up, with your address and a code from your authenticator app once you have added one, or, where your Mila's admins have set it up, with your organization's own sign-in.
 
 ## Getting an account
 
@@ -32,13 +32,105 @@ A passkey lets a device sign you in with your fingerprint, face or screen lock. 
 
 To add one, go to Settings, Security and choose Add a passkey. The same page lets you rename or remove your passkeys. Removing one takes a second click to confirm, needs a recent sign-in (see [Signing in again for sensitive changes](#signing-in-again-for-sensitive-changes)), and sends you an email saying it is gone.
 
-Email links always work too, so removing a passkey never locks you out.
+Email links work too, so removing a passkey doesn't lock you out. Where your Mila requires a second step and a passkey is your only one, it stays until you add another.
+
+A passkey also works as the second step after an email link.
 
 Passkeys need your Mila to have a domain name. If it is reached by an IP address, Settings, Security says they are off.
 
+## A second step after the email link
+
+An email link proves only that you can read your email. A second step asks for one more thing after the link, so someone who gets into your email still can't get into Mila: a code from an authenticator app on your phone, a security key you touch, or one of your passkeys. Signing in with a passkey never asks for it, since a passkey is a second step already, and neither does signing in with your organization's button (see [Signing in with your organization](#signing-in-with-your-organization)), since your organization's own sign-in stands for one.
+
+### Adding an authenticator app
+
+1. Go to Settings, Security and choose Add an authenticator app.
+2. In Microsoft Authenticator, Google Authenticator, 1Password or any app that makes 6-digit codes, add an account and scan the QR code. If you can't scan it, type the key shown beside it. On the phone with the app, Open in an authenticator app on this device does it for you.
+3. Type the code the app shows, name it if you like (Phone, say), and choose Turn it on.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/second-step-dark.webp"><img alt="The second step in Settings, Security" src="images/second-step-light.webp"></picture>
+
+Your first second step comes with ten recovery codes, shown once. Each signs you in once in place of your app, for the day your phone is lost or flat. Download, copy or print them, keep them away from your phone, check I've saved them, and choose Done.
+
+You can add more apps, and rename or remove each one. Adding or removing one needs a recent sign-in (see [Signing in again for sensitive changes](#signing-in-again-for-sensitive-changes)), and Mila emails you about each. Removing the last turns the second step off, and its recovery codes stop working.
+
+### Adding a security key
+
+A security key, such as a YubiKey, is a small device you plug in or hold to your phone and touch. In Settings, Security, choose Add a security key, name it if you like (YubiKey on my keyring, say), choose Add, and touch the key when it blinks. It works only as your second step, never as a sign-in on its own, so older keys and keys with no room left for passkeys work too. Add as many as you like; each can be renamed or removed. A key needs your Mila to have a domain name, as passkeys do.
+
+If you're asked for a PIN, it's the security key's own PIN, set on the key itself, not your computer's or your Windows PIN. Windows asks for it whenever the key has one, even though Mila doesn't need it, and its prompt may say Save your passkey. Don't guess: after 8 wrong tries the key locks, and the only way back erases every sign-in stored on it. A YubiKey's PIN can be checked or changed in Yubico's Yubico Authenticator app, under Passkeys.
+
+A key that can hold passkeys, such as a YubiKey 5, can sign you in on its own instead: add it under Passkeys (Add a passkey), not Security keys. Then Sign in with a passkey asks you to touch the key and type its PIN, with no email link at all. Under Security keys, a key is only ever your second step.
+
+### Signing in with it
+
+After you open an email link, Mila shows One more step. Type the code your app shows now and choose Continue. Each code works once; if one fails, wait for the next and check your phone's clock. After five wrong codes, or ten minutes, ask for a new link.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/second-step-code-dark.webp"><img alt="One more step, after the email link" src="images/second-step-code-light.webp"></picture>
+
+With a security key, the page says Touch your security key: choose Use my security key and touch it when it blinks. The page offers your other ways too: Use a code instead, Use a passkey instead, Use a security key instead, or Use a recovery code. The one you used last comes first. A recovery code is used up, Mila emails you that it was, and Settings, Security shows how many are left. Make new codes there; the old ones stop working.
+
+### Signing in with your app, no email
+
+Once you have an authenticator app, you can sign in without an email link. On the sign-in page, type your address, choose Use my authenticator app, type the code the app shows, and choose Continue. Mila sends no email, and this counts as your second step, so your Mila's rule asks nothing more of it.
+
+Any of your apps works, and each code works once, here or after an email link. Recovery codes don't work here; use them after an email link. If you have just asked for a link, Check your email offers Use its code instead, and the code page has Email me a sign-in link instead.
+
+Signing in with only the code doesn't let you change your email address, how you sign in, or your tokens: sign in with the email link or a passkey for that (see [Signing in again for sensitive changes](#signing-in-again-for-sensitive-changes)).
+
+A code that doesn't work gets the same answer whether or not the address has an account or an app, so the page tells nobody who is on your Mila. After 5 wrong codes in a row, Mila pauses signing in this way, emails you, and notes it in Recent activity; until you sign in once with an email link (and your second step), a passkey or your organization's button, even the right code gets the same answer. It also refuses more than 30 wrong codes a day this way. None of that stops the email link or your passkeys.
+
+### If you lose your phone
+
+Sign in with an email link and a recovery code, a security key or a passkey, then remove the lost phone's app and add one on the new phone. A lost key goes the same way. With neither, ask an admin of your Mila to reset your second step: your apps, keys and recovery codes go, and an email link alone signs you in until you set up a new second step or add a passkey. Your passkeys stay, and still sign you in on their own, unless the admin removed them too. Signed in by that email link, you can set up a new second step or passkey, and remove the lost device's passkey, without signing in with a passkey first. That lasts for your days to set up a second step if your Mila requires one, or 14 days if it doesn't; after that your passkeys count as a second step again.
+
+Mila asks you to wait after a few wrong codes, and takes no more than 30 wrong codes for your account in a day. After 5 in a row it emails you, since whoever is trying them has your email link.
+
+### When your Mila requires one
+
+An admin can require a second step of the admins, or of everyone, guests included. Mila emails you when that starts, with the date to set one up by, and Settings, Security shows it as Required by this Mila. Until then, each sign-in by email link reminds you, with Set one up now and Later. After that date, an email link alone no longer signs you in; a passkey, or your organization's button where your Mila has one, still does.
+
+While it is required, your only second step can't be removed, and neither can a passkey that is your only one: add another first.
+
+### For admins
+
+Settings, Admin has two tabs, General and Sign-in. Sign-in holds Require a second step, People's second steps and, below them, Sign in with your organization (see [Setting it up](#setting-it-up)). Require a second step offers three choices: not required, required for admins, or required for everyone, with the days people have to set one up (1 to 90). Choose Save. Everyone it newly asks, who has none yet, is emailed, and their days begin then; every admin is emailed of the change. Saving it, and Reset, need a sign-in from the last 10 minutes. While signing in with your organization is on, the rule asks nothing of addresses at its domains, since they sign in with the organization; if it is turned off, their days begin at their next email link.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/admin-sign-in-dark.webp"><img alt="Settings, Admin, Sign-in, with who must use a second step and everyone&#x27;s" src="images/admin-sign-in-light.webp"></picture>
+
+People's second steps lists each person with what they have set up and how many recovery codes are left. Remind emails someone who has none yet (once an hour at most). Reset takes away someone's authenticator apps, security keys and recovery codes, for a lost phone, and gives them the days to set one up again. Their passkeys stay, unless you check Remove their passkeys too (for a lost device that held one); until they set up a new second step or add a passkey, an email link signs them in without one and lets them set one up, for the days the rule gives them, or 14 days if it asks nothing of them. It takes a second click, and goes in both of your security logs. Signing someone out everywhere takes their second step away too, since whoever took the account may have added one of their own.
+
+If the admins themselves are locked out, someone at the server can run `mila user reset-second-step` with the person's email address, adding `--remove-passkeys` when the lost device held a passkey (see [the self-hosting notes](https://github.com/locodarwin/mila/blob/main/docs/self-hosting.md#the-first-account)).
+
+## Signing in with your organization
+
+If your Mila's admins have set it up, the sign-in page has a button with your organization's name, such as Sign in with Okta, above the email link. It takes you to your organization's sign-in (Okta, Microsoft Entra ID, Google Workspace, Authentik or another) and back to Mila, signed in, to the page you were going to. Your organization's own sign-in, with whatever it asks of you, is all Mila asks for.
+
+It works for people already on this Mila with an address at your organization's domains: your organization gives Mila your email address, and Mila signs in whoever here has it. If nobody does, the page says to ask someone here to invite you. If your organization hasn't verified your address, it says that instead. An address anywhere else is told to use the email link.
+
+An address at your organization's domain signs in with the button only: ask for an email link, use a passkey, or type an authenticator app's code, and the page says to use the button. An invitation to such an address makes your account and then points you to the button. A sign-in with the button lasts at most 7 days, and the desktop app signed in through it ends with it, so when your organization turns you off, your access to Mila ends within a week. Your address can't be changed into or out of the domains here while it is on. API tokens keep working; when someone leaves, an admin removes their tokens, or them, in Mila. Guests and people with an address elsewhere keep the email link, passkeys and their authenticator apps.
+
+The [desktop app](The-desktop-app) and apps that connect over OAuth sign in through your browser, so the button works for them as well. Recent activity in Settings, Security names a sign-in this way, such as Signed in with Okta.
+
+### Setting it up
+
+Instance admins set it up in Settings, Admin, Sign-in:
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/org-sign-in-dark.webp"><img alt="Settings, Admin, Sign-in, with an Okta app&#x27;s issuer, client ID and secret filled in and the organization&#x27;s domain" src="images/org-sign-in-light.webp"></picture>
+
+1. At the provider, make a web app that signs in with OpenID Connect, with the sign-in address shown on the page (Copy copies it) as its redirect address.
+2. Choose the provider, and fill in the issuer, the client ID and the client secret the provider gave. The button's words start as Sign in with and the provider's name; change them if you like.
+3. Under Email addresses at, enter your organization's domain, or several separated by commas. At least one: only addresses there sign in this way.
+4. Choose Try signing in. A new tab goes through the whole sign-in without saving anything, and says whom the provider signed in and who that is on this Mila. If something is wrong, it says what: a wrong secret, an issuer that doesn't match, an address the provider hasn't verified.
+5. Choose Save. It asks for a try of the same provider, issuer, client ID, secret and domains that worked within the hour, and if your own address is at one of the domains, a try as yourself, so a mistake can't lock anyone out. Changing only the button's words needs no new try.
+
+Trying and saving need a sign-in from the last 10 minutes. Once it is on, or its domains change, people at the domains who were signed in by email link or passkey are signed out, and every admin is emailed when it is turned on or off, or its issuer, client ID or domains change.
+
+The secret is kept sealed and never shown again; leave its field empty to keep it, or type it again if you change the issuer or client ID. Turn off takes the button away and gives everyone the email link back, keeping the settings. If the provider stops working and nobody can get in, whoever runs the server can run `mila oidc off` there. [Self-hosting](https://github.com/locodarwin/mila/blob/main/docs/self-hosting.md#signing-in-with-your-organization) has each provider's settings.
+
 ## How long you stay signed in
 
-A sign-in on a device lasts 30 days from the last time you used Mila there. Each use starts the 30 days again, up to 90 days after you signed in. After 90 days you sign in again, however often you use it.
+A sign-in on a device lasts 30 days from the last time you used Mila there. Each use starts the 30 days again, up to 90 days after you signed in. After 90 days you sign in again, however often you use it. A sign-in with your organization's button lasts 7 days from when you signed in, and doesn't start again with use.
 
 When a session ends, push notifications to that device stop too. See [Phone push and the 30-day rule](Notifications#phone-push-and-the-30-day-rule).
 
@@ -46,7 +138,7 @@ When a session ends, push notifications to that device stop too. See [Phone push
 
 Some actions need a sign-in from the last 10 minutes:
 
-- adding or removing a passkey
+- adding or removing a passkey, an authenticator app, a security key or recovery codes
 - changing your email address
 - deleting your account
 - making a calendar feed or an API token
@@ -55,7 +147,7 @@ Some actions need a sign-in from the last 10 minutes:
 - signing in the [desktop app](The-desktop-app)
 - making someone an instance admin
 
-If your account has a passkey, that sign-in must have been with a passkey.
+If your account has a passkey, that sign-in must have been with a passkey, your organization's button, or an email link and your second step. A sign-in with only your authenticator app's code never counts here, passkey or not: sign in again with the email link or a passkey.
 
 If you were signed in longer ago, Mila refuses and says why. The message offers Sign in again, which brings you back to where you were. Making someone an instance admin shows the message without that button: sign in again, then come back to Settings, Admin.
 
@@ -77,7 +169,7 @@ Recent activity on the same page lists sign-ins and changes to how you sign in, 
 
 The [desktop app](The-desktop-app) shows in the list like any other device.
 
-If an instance admin signs you out everywhere, every session ends at once. So do your API tokens, calendar feeds and email-to-task addresses, any change of address or sign-in link you had asked for, and your passkeys. Mila emails you to say so. Sign in again with an email link, then add your passkeys again.
+If an instance admin signs you out everywhere, every session ends at once. So do your API tokens, calendar feeds and email-to-task addresses, any change of address or sign-in link you had asked for, your passkeys and your second step. Mila emails you to say so. Sign in again with an email link, then add your passkeys and second step again.
 
 ## Your name, picture and address
 

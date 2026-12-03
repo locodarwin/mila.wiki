@@ -31,6 +31,7 @@ In the projects shared with you, you can work on tasks much as a member does:
 - add tasks, edit them, complete them, delete them, and move them between your shared projects
 - write notes and wiki pages, and add wiki pages
 - add subtasks, checklists, files and comments
+- use the files of the projects shared with you, on their Files tabs: upload, move, attach and delete them
 - set assignees, labels already made, dependencies between tasks you can see, and custom field values
 - log time and run a timer
 - pick tasks for My Day and set reminders, which are yours alone
@@ -47,7 +48,7 @@ The Time page shows only your own time.
 The app leaves out what a guest cannot do, so you will not find these:
 
 - Making a project, or renaming, archiving or deleting one, or editing its statuses.
-- Adding a task to the Inbox. Guests have no Inbox, and going there takes you to Projects. Quick add asks you to name a project, such as `#alpha`, or to open one first.
+- Adding a task to the Inbox. Guests have no Inbox, and going there takes you to Projects. Quick add asks you to name a project, such as `#alpha`, to choose one in its Project list, or to open one first.
 - Adding a label, or a custom field.
 - Email to task. Guests have no addresses for turning email into tasks.
 

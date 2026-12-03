@@ -14,6 +14,8 @@ A highlight's colors come from your theme, so words stay readable in every one.
 
 In a wiki page, the bar also has Comment. See [Comments on a page](The-wiki#comments-on-a-page).
 
+A task's comments are written with the same bar. There it has the lists, checklist, quote and code block a comment can hold, in place of Font, Size and Highlight. See [Comments](Comments#formatting).
+
 Markdown typed as you write works too: `**bold**`, `*italic*`, `#` and a space for a heading, `-` and a space for a list.
 
 These keys are always available, and cannot be changed:
@@ -24,6 +26,19 @@ These keys are always available, and cannot be changed:
 | `Ctrl+I` | Italic |
 | `Ctrl+Shift+S` | Strikethrough |
 | `Ctrl+E` | Code |
+
+
+## The toolbar in a page
+
+A wiki page has a toolbar at the top, beside the page's path. It sets the line's style (text or a heading), makes words bold, italic, struck through, code or a link, and starts lists, checklists and quotes. It also puts in a table, a code block, a divider, an image or SVG file, a diagram or a drawing. Insert holds everything the `/` menu has.
+
+The toolbar works where the cursor is, and leaves the cursor in the text. A heading, list or box changes the line you are on; anything else goes on a line of its own, so the words around the cursor stay whole. Link asks for an address: with words selected they become the link, and without, the address goes in as one.
+
+When the bar is short of room, the page's path shortens first, and the pages between the top and this one go under "…". Then the toolbar puts its rarer buttons away: tables, images, diagrams and drawings are still in Insert, and lists and the other marks go under More formatting.
+
+From the text, `Alt+F10` goes to the toolbar when no words are selected, and to the bar over them when some are. The arrow keys move along it, and `Escape` goes back to the text.
+
+On a phone the toolbar sits above the keyboard while you write in a page; swipe it sideways for the rest, Undo included. To hide it, clear Show the formatting toolbar in the page's More menu. The choice follows you to every device.
 
 ## Lists, tables and more
 
@@ -82,11 +97,31 @@ The chart is worked out on each reader's device, so it is always current and wor
 
 Only shared report views can go in a page. Make one on the Reports page with Save as view, then share it.
 
+## Diagrams
+
+Choose Diagram from the `/` menu, then a kind: a flowchart, sequence diagram, state diagram, class diagram, entity relationship diagram, org chart, architecture diagram, mind map, timeline, Gantt chart or pie chart. Each starts as a small example to change. Typing a kind's name after the `/` finds it too.
+
+A diagram is drawn from text in [Mermaid](https://mermaid.js.org)'s language. While the cursor is in a diagram, its text shows under the drawing, or beside it on a wide page, and the drawing changes as you type. If the text has a mistake, the last drawing stays, dimmed, with the mistake and its line under the text. Escape leaves the text, and Edit on the diagram goes back to it.
+
+A line such as `accTitle: Request flow` names the diagram, for screen readers, full screen and downloads, and `accDescr:` describes it. The buttons on a diagram show it full screen, where you can zoom and move it, copy its text, or download it as an SVG or PNG picture. Its colors come from your theme.
+
+A diagram is kept as a code block in the language `mermaid`, which GitHub, Obsidian and Notion draw too. People can change one together, and a page's history shows what changed in its text. Diagrams are drawn on your device, so they work offline: the common kinds always, and the others once one has been drawn while connected.
+
+## Drawings
+
+Choose Drawing from the `/` menu in a wiki page, then how it starts: blank, a flowchart, an org chart or an architecture. The drawing opens full screen to draw in, and Done puts it back in the page. Edit, on the drawing, opens it again. Drawings are for pages; a task's notes don't offer them.
+
+The tools along the top draw boxes, ellipses, diamonds, cylinders, text, sticky notes, arrows, lines and pen strokes, and place a picture from the page's files. Click to put a shape down at its usual size, or drag to size it. Double-click a shape to write in it; it grows taller for its words. Drag from one shape to another with the arrow or line tool to join them, and a joined line follows its shapes wherever they go.
+
+The panel at the side changes what is picked: its fill and edge color (from your theme's highlight and chart colors), the size and weight of its words, a line's route (straight, elbow or curved), its arrowheads and dashes, and which shapes sit in front. Shapes snap to the grid and to each other while they move; the magnet button turns that off, and holding Alt moves a shape freely.
+
+From the keyboard, Tab goes from shape to shape, the arrow keys move the one picked, Enter writes in it and Delete removes it. Everyone who can edit the page can change a drawing at once, and anyone who can read it can open it full screen. The page also keeps a picture of the drawing, made when you choose Done, so exports and other Markdown apps show it as an image.
+
 ## Images
 
 Choose Image from the `/` menu to put a picture in the text. The images already attached to the task or page show to pick from, or upload a new one, which is attached for you.
 
-Images can be PNG, JPEG, GIF or WebP, up to 25 MB. Uploading needs a connection.
+Images can be PNG, JPEG, GIF, WebP or SVG, up to 25 MB. Uploading needs a connection.
 
 Click an image and the bar has three more choices:
 

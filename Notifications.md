@@ -6,7 +6,7 @@ You are never told about your own changes, and you only hear about tasks you can
 
 The bell in the sidebar shows how many notifications you have not read. On a phone it is in the top bar. Opening one takes you to its task and marks it read. Mark all read clears the count.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/notifications-dark.webp"><img alt="The notifications list open from the bell: tasks due today and a teammate&#x27;s comment, each with where it is and when." src="images/notifications-light.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/notifications-dark.webp"><img alt="The notifications list open from the bell: teammates&#x27; comments, each with its task, what was said and when." src="images/notifications-light.webp"></picture>
 
 Choosing a push or an email's link also marks its notification read, and switches to the right workspace.
 

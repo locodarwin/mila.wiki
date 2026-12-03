@@ -9,12 +9,13 @@ Deleted projects, tasks, wiki pages and templates stay here for 30 days, then ar
 - A deleted task or project takes what hangs off it along, and Restore brings that back.
 - A wiki page deleted with the page above it comes back with that page, so only the page you deleted is listed.
 - Restoring a page brings back its subpages, and the pages above it if those were deleted.
+- A folder in [Files](Files) deleted with what it holds is listed alone, and comes back with what it held. A file comes back with the folders above it if those were deleted.
 
 The trash shows the workspace you are in. A guest's trash shows only what was deleted in the projects shared with them.
 
 Deleting from a [right-click menu](Right-click-menus), or deleting several [selected tasks](Selecting-tasks) at once, asks nothing: the message after it has Undo, and a deleted task, project or page goes to the trash as usual.
 
-Comments, checklist items, files, labels, fields and saved views do not go to the trash. [Undo](Offline-and-sync#undo) can take those deletes back. A deleted workspace does not go to the trash either. See [Renaming and deleting a workspace](People-and-roles#renaming-and-deleting-a-workspace).
+Comments, checklist items, a task's or page's own files, labels, fields and saved views do not go to the trash. [Undo](Offline-and-sync#undo) can take those deletes back. A deleted workspace does not go to the trash either. See [Renaming and deleting a workspace](People-and-roles#renaming-and-deleting-a-workspace).
 
 ## The archive
 

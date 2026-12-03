@@ -57,8 +57,8 @@ Click a task to open it in a panel beside the list. Its address changes too, so 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/app-dark.webp"><img alt="A project&#x27;s tasks with one task&#x27;s panel open on the right, showing its details and schedule." src="images/app-light.webp"></picture>
 
-- Drag the panel's edge to make it wider or narrower.
-- The button at the top expands it to fill the page, and takes it back.
+- Drag the panel's edge to make it wider or narrower, from 320 pixels up to all but 264 pixels kept for the list. A smaller window shows it narrower, and it goes back to your width when there is room again.
+- The button at the top, or `f`, expands it to fill the page, and takes it back.
 - `Escape` closes it, after closing any menu or picker that is open inside it.
 - On a phone it opens as a sheet over the page. Pull it down by its top bar, or tap Close.
 
@@ -119,7 +119,9 @@ A task's priority is None, Low, Medium, High or Urgent. Set it in the panel, wit
 
 Labels belong to the whole workspace, so one label can mark tasks in any project.
 
-In the panel, choose the plus beside Labels and tick the ones you want. Type in New label there to make one and put it on the task. Settings, Labels and fields renames them, changes their colors and deletes them. Deleting a label shows Undo.
+In the panel, choose the plus beside Labels and tick the ones you want. Type in New label there to make one and put it on the task. Settings, Labels and fields renames them, changes their colors, puts them in order and deletes them. Deleting a label shows Undo. Drag a label there by its handle, or use its arrows or `Alt+Up` and `Alt+Down`, to move it; labels show in that order everywhere.
+
+Name labels as a group and a value, such as Complexity: Low and Complexity: High, and views can sort, group, filter and show tasks by the group. See [Label groups](Saved-views#label-groups).
 
 ## Assignees
 
@@ -152,9 +154,11 @@ Fill fields in the task's panel, or in the cells of a [table](Layouts#table). Sa
 
 Choose Add a file, and pick one file. A file can be up to 25 MB, and adding one needs a connection.
 
-Images in PNG, JPEG, GIF or WebP open in the browser. Other files download. The X beside a file removes it.
+Images in PNG, JPEG, GIF, WebP or SVG open in the browser. Other files download. The X beside a file removes it.
 
 An image in the notes is a file attached to the task. See [Images](Writing-in-notes-and-pages#images).
+
+From Files links a file from [Files](Files) to the task: it shows the file's newest version, and the X takes it off the task without deleting it. Save to Files, in a task's own file's menu, puts a copy of it in the project's files.
 
 ## History
 

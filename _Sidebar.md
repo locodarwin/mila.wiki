@@ -34,6 +34,10 @@
 - [The wiki](The-wiki)
 - [Writing in notes and pages](Writing-in-notes-and-pages)
 
+### Files
+
+- [Files](Files)
+
 ### Working together
 
 - [People and roles](People-and-roles)
