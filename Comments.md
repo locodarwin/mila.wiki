@@ -12,7 +12,11 @@ Wiki pages have comments too, pinned to the words they are about. See [Comments 
 
 ## Formatting
 
-Select some words and the same bar as in notes shows over them, with bold, italic, strikethrough, code, link and heading, then a bulleted list, numbered list, checklist, quote and code block. From the keyboard, `Alt+F10` goes to the bar, the arrow keys move along it, and `Escape` goes back to the text.
+Select some words and the same bar as in notes shows over them, with bold, italic, strikethrough, code, link and heading, then a bulleted list, numbered list, checklist, quote and code block.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/comment-formatting-dark.webp"><img alt="A comment being written, with words selected and the formatting bar over them, ending in the lists, checklist, quote and code block." src="images/comment-formatting-light.webp"></picture>
+
+From the keyboard, `Alt+F10` goes to the bar, the arrow keys move along it, and `Escape` goes back to the text.
 
 Markdown typed as you write works too: `**bold**`, `*italic*`, `#` and a space for a heading, `-` or `1.` and a space for a list, `[ ]` and a space for a checklist, `>` and a space for a quote, and three backticks and a space for a code block. At the start of an empty line, `/` also offers a heading, the lists, the quote and a code block.
 
@@ -23,6 +27,8 @@ Whoever wrote a comment can tick its checklist boxes right where it shows, witho
 ## Mentioning someone
 
 Type `@` and choose from the list, which narrows as you type. Use the arrow keys, then `Enter` or `Tab` to pick. A long list scrolls, keeping your choice in view. `Escape` closes the list.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/comment-mention-dark.webp"><img alt="The comment box with @ typed and the list of people who can reach the task open under it." src="images/comment-mention-light.webp"></picture>
 
 The list shows who can reach this task: the workspace's members, and any guests the project is shared with. For a task in the Inbox, that means members only. You are not in the list. A guest the project is not shared with does not appear.
 
@@ -53,11 +59,19 @@ An address starting with `http://`, `https://` or `www.` becomes a link when the
 
 An address of this Mila, such as a project, a wiki page or a task copied from the address bar, opens right here in the app. Any other address opens in a new tab.
 
+## Pictures
+
+Paste a picture, such as a screenshot, or drop image files in a comment. They are attached to the task, or to the page for a page's comment, and show in the comment. Paste an image's address and Mila keeps a copy of the image, as in [notes and pages](Writing-in-notes-and-pages#images).
+
+A comment shows only pictures attached to its own task or page. Any other image written in it stays as the words written, so no other site learns who reads the comment.
+
+Click a picture in the comment box to size it as in [notes and pages](Writing-in-notes-and-pages#images): drag its handles, or choose Image size in the bar for a quarter, half, three quarters, the full width or any whole percent from 10 to 100. The height follows the width.
+
 ## Comments on wiki pages
 
-In a wiki page, select some words and choose Comment in the formatting bar, or press `Ctrl+Alt+M`. The comment goes in the Comments tab beside the page, and the words are highlighted. Anyone who can read the page can comment, guests included.
+In a wiki page, select some words and choose Comment in the formatting bar, or press `Ctrl+Shift+M`. The comment goes in the Comments tab beside the page, and the words are highlighted. With no words selected, the same key, or Comment on the page, starts a thread on the page as a whole. Anyone who can read the page can comment, guests included.
 
-Page comments are plain text, without a task comment's formatting, but mentions, `/task`, `/wiki` and web addresses all do the same. Each thread can also take replies, and is resolved when it is settled. See [Comments on a page](The-wiki#comments-on-a-page).
+Page comments are written and shown just as a task's are: Markdown, mentions, `/task`, `/wiki`, checklists and web addresses all do the same. Each thread can also take replies, and is resolved when it is settled. See [Comments on a page](The-wiki#comments-on-a-page).
 
 ## Who hears about a comment
 

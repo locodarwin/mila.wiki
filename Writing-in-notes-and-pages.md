@@ -2,7 +2,11 @@ A task's notes and a wiki page are written in the same editor.
 
 ## Formatting
 
-Select some text and a small bar shows over it, with bold, italic, strikethrough, code, link and heading. From the keyboard, `Alt+F10` goes to the bar, the arrow keys move along it, and `Escape` goes back to the text.
+Select some text and a small bar shows over it, with bold, italic, strikethrough, code, link and heading.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/formatting-bar-dark.webp"><img alt="Words selected in a wiki page, with the formatting bar over them: bold, italic, strikethrough, code, link, heading, Font, Size, Highlight and Comment." src="images/formatting-bar-light.webp"></picture>
+
+From the keyboard, `Alt+F10` goes to the bar, the arrow keys move along it, and `Escape` goes back to the text.
 
 The bar also has Font, Size and Highlight for the selected words:
 
@@ -30,7 +34,10 @@ These keys are always available, and cannot be changed:
 
 ## The toolbar in a page
 
-A wiki page has a toolbar at the top, beside the page's path. It sets the line's style (text or a heading), makes words bold, italic, struck through, code or a link, and starts lists, checklists and quotes. It also puts in a table, a code block, a divider, an image or SVG file, a diagram or a drawing. Insert holds everything the `/` menu has.
+A wiki page has a toolbar at the top, beside the page's path.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/wiki-toolbar-dark.webp"><img alt="The toolbar at the top of a wiki page, beside its path: the line&#x27;s style, the marks, lists, Insert and More formatting, then the page&#x27;s Comments, Markdown, lock and More." src="images/wiki-toolbar-light.webp"></picture>
+ It sets the line's style (text or a heading), makes words bold, italic, struck through, code or a link, and starts lists, checklists and quotes. It also puts in a table, a code block, a divider, an image or SVG file, a diagram or a drawing. Insert holds everything the `/` menu has.
 
 The toolbar works where the cursor is, and leaves the cursor in the text. A heading, list or box changes the line you are on; anything else goes on a line of its own, so the words around the cursor stay whole. Link asks for an address: with words selected they become the link, and without, the address goes in as one.
 
@@ -39,6 +46,8 @@ When the bar is short of room, the page's path shortens first, and the pages bet
 From the text, `Alt+F10` goes to the toolbar when no words are selected, and to the bar over them when some are. The arrow keys move along it, and `Escape` goes back to the text.
 
 On a phone the toolbar sits above the keyboard while you write in a page; swipe it sideways for the rest, Undo included. To hide it, clear Show the formatting toolbar in the page's More menu. The choice follows you to every device.
+
+To the right of the toolbar are the page's own buttons: Comments, Markdown, the lock and More. The lock locks the page against changes, and the toolbar goes away until it is unlocked; see [Locking a page](The-wiki#locking-a-page).
 
 ## Lists, tables and more
 
@@ -53,9 +62,14 @@ Type `/` at the start of a line for a menu of what can go there:
 - two or three columns
 - a foldable section
 - a saved view
+- a report's chart
+- a diagram
+- a drawing, in a wiki page
 - a note, tip or warning box
 - an image
 - a divider
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/slash-menu-dark.webp"><img alt="The / menu open at the start of a line in a wiki page, listing headings, lists, a checklist, a table and the rest." src="images/slash-menu-light.webp"></picture>
 
 Keep typing to narrow it, choose with the arrow keys and `Enter`, or press `Escape` to keep the `/` as it is. The list scrolls to keep your choice in view.
 
@@ -119,17 +133,25 @@ From the keyboard, Tab goes from shape to shape, the arrow keys move the one pic
 
 ## Images
 
-Choose Image from the `/` menu to put a picture in the text. The images already attached to the task or page show to pick from, or upload a new one, which is attached for you.
+Choose Image from the `/` menu to put a picture in the text. The images already attached to the task or page show to pick from, or upload a new one, which is attached for you. Files, beside them, shows the images in the workspace's Files and, for a task or page in a project, that project's Files, with their folders and a search. The one you pick is copied onto the task or page as it is now, so a later version of the file leaves the picture as it was, and exports and copies carry it.
 
-Images can be PNG, JPEG, GIF, WebP or SVG, up to 25 MB. Uploading needs a connection.
+Paste a picture, such as a screenshot, or drop image files straight into the text, and they are attached and go in where the cursor is.
+
+Images can be PNG, JPEG, GIF, WebP or SVG, up to 25 MB. Adding one needs a connection; offline, Mila says so and leaves your text as it was.
+
+Mila never shows a picture straight from another site, since that would tell the site who reads the page and when. Put the address in From a link, paste an image's address, or write `![](https://...)` in the Markdown view, and Mila's server fetches the image once and keeps a copy on the task or page. It fetches only from the public internet, images only, up to 25 MB. If it can't, the address stays a link and Mila says why. A picture from another site that is already in the text, from an import say, shows as a link with its words.
 
 Click an image and the bar has three more choices:
 
-- Image size: a quarter, half, three quarters or the full width, or As it is.
+- Image size: a quarter, half, three quarters or the full width, or As it is, and a Size field for any whole percent from 10 to 100.
 - Where it sits: on the left or the right, with the text beside it, or in the middle.
 - Caption: a line under the picture.
 
-On a phone an image takes the full width.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/image-resize-dark.webp"><img alt="An image selected in a wiki page, with handles on its corners and edge, and the Image size menu open over it: a quarter, half, three quarters, the full width, As it is, and the Size field." src="images/image-resize-light.webp"></picture>
+
+A selected image also has handles on its corners and its outer edge. Drag one to make the image any size, with a mouse, a pen or a finger. The height follows the width, and the size shows beside the picture as you drag. Within 2 points of a quarter, half, three quarters or the full width, it settles on that size. One drag is one step to undo. From the keyboard, `Ctrl+>` makes the selected image 5 points bigger and `Ctrl+<` 5 points smaller; Settings, Keyboard can change them.
+
+A size is a share of the width the image sits in, a column or the page, so an image fits a phone too. On a narrow screen an image on the left or right goes in the middle, with the text under it. The size is kept in the Markdown, as a note after the image that other Markdown apps leave hidden, so exports carry it.
 
 ## A page's font and size
 

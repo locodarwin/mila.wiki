@@ -26,7 +26,7 @@ While anything is selected, the task keys act on all of it: `x` completes, `t` a
 
 ## The bar
 
-A bar comes up at the bottom of the page with the count and what you can do: Complete, Schedule, Priority, Status, Labels, Assign, Move to, and More, which holds Add to My Day, Copy links and Delete. The X at its end clears the selection.
+A bar comes up at the bottom of the page with the count and what you can do: Complete, Schedule, Priority, Status, Labels, Assign, Move to, and More, which holds Add to My Day, Copy links, Copy or move to workspace and Delete. The X at its end clears the selection.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/selecting-dark.webp"><img alt="Three tasks selected in a list, ticked on the left, and the bar at the bottom with Complete, Schedule, Priority, Status, Labels, Assign, Move to and More." src="images/selecting-light.webp"></picture>
 
@@ -61,6 +61,10 @@ Move to works as moving one task does: each task takes a status of the same kind
 
 Copy links copies a list of links to the tasks, one line each, which you can paste into a wiki page.
 
+### Another workspace
+
+Copy or move to workspace opens [Copy between your workspaces](Exports-and-imports#copying-between-your-workspaces) with the selected tasks chosen. It shows when you are a member, not a guest, of this workspace and another.
+
 ## What stays selected
 
 What you select stays selected as you scroll, open a task or make a change, so you can make another.
@@ -71,7 +75,7 @@ On a board, drag one of the selected cards to another column and the others go w
 
 ## Rules and other people
 
-Your [automations](Automations) run for each task you change, as if you had changed them one by one. A change to many counts once toward a rule's limit of 200 runs an hour.
+Your [automations](Automations) run for each task you change, as if you had changed them one by one. A change to many counts once toward a rule's limit of 200 runs an hour, though a rule still stops after 2,000 runs in an hour however they came.
 
 Someone you assign several tasks at once gets one notification on their phone or computer for all of them, and a notification for each task in their list. See [Notifications](Notifications).
 

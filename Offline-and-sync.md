@@ -13,6 +13,8 @@ The dot at the foot of the sidebar tells you how your changes are doing, in word
 
 On a phone the dot is in the top bar. A dot alone means everything is synced, and a short word shows otherwise.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/sync-offline-dark.webp"><img alt="The sidebar offline after three tasks were completed without a connection: the sync dot at its foot says Offline and how many changes are waiting to be sent." src="images/sync-offline-light.webp"></picture>
+
 ## Working offline
 
 Add, edit, complete and move tasks as usual. The changes are saved on the device and sent when the connection comes back. Once Mila has been opened on a device, it starts there offline too.
@@ -24,7 +26,7 @@ Some things need the server, and wait for a connection:
 - the trash
 - workspace members and invitations
 - exports and JSON imports
-- the Security, Notifications, Calendar, Email to task, API tokens, Webhooks and Admin settings
+- the Security, Notifications, API tokens, Bots, Calendar feeds, Email to task, Webhooks and Admin settings
 - an automation's recent runs
 - a task's history and a wiki page's history
 - adding a file, uploading an image, or uploading to or saving in [Files](Files)
@@ -80,7 +82,7 @@ Notes written before an update may show without editing until the device has syn
 
 Sometimes a device loads a workspace afresh by itself: when you are given or lose a project as a guest, when your role changes to or from guest, after a long time away, or after the server is restored from a backup. Edits you had not sent are kept and sent on top.
 
-Signing out is different: it deletes this device's copy, unsent changes included, after warning you about them. If your session ends while Mila is open here, the copy goes too, but your unsent changes wait for you to sign in again. See [Signing out](Signing-in#signing-out).
+Signing out is different: it deletes this device's copy, unsent changes included, after warning you about them. If your session ends, the copy goes too (at once if Mila is open here, or else the next time it opens here and reaches the server), but your unsent changes wait for you to sign in again. See [Signing out](Signing-in#signing-out).
 
 Signing in as someone else on the same device, with a sign-in link, deletes the first person's copy in the same way, unsent changes included. The link's page warns first and says how many changes would go. See [Signing in with an email link](Signing-in#signing-in-with-an-email-link).
 

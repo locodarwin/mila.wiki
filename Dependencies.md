@@ -6,6 +6,8 @@ Open the task that waits. Under Dependencies, Blocked by, choose Add a task it w
 
 Blocking, just below, lists the tasks that wait for this one. Remove either kind with the button at the end of its line.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/dependencies-dark.webp"><img alt="The Dependencies section of Hire for the second shift: under Blocked by, Decide on the second shift with its due date, and Add a task it waits for; under Blocking, Nothing waits for it." src="images/dependencies-light.webp"></picture>
+
 You can also draw a dependency on a [timeline](Layouts#timeline).
 
 A task can wait for tasks in other projects of the workspace. Mila refuses a dependency that would go in a circle, such as a task waiting for one that already waits for it, and says which tasks are involved.

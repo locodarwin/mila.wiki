@@ -12,13 +12,15 @@ Call Dana tomorrow 3pm #work !high
 
 This makes a task called "Call Dana", due tomorrow at 3 PM, in the project Work, with high priority.
 
-`Enter` adds the task and closes quick add. `Escape` closes it without adding, as does Cancel on a touch screen. Syntax, under the field, is a short reminder of what follows.
+`Enter` adds the task and closes quick add, from the text, the Project list or Syntax alike. `Escape` closes it without adding, as does Cancel on a touch screen. Syntax, under the field, is a short reminder of what follows.
 
 ## Where the task goes
 
 The Project list under the field shows where the task goes, and the line at the bottom says so too. A project named with `#` comes first. Then comes one you choose in the list, then the project on screen (a project, or a saved view of one project), and otherwise the Inbox. Added from My Day, the task also goes into My Day.
 
 Choosing in the list takes a `#` project out of the text, so the two never disagree, and naming one with `#` afterwards moves the list to it. Each time quick add opens, the list starts again from the project on screen.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/quick-add-syntax-dark.webp"><img alt="Quick add with Syntax open under the field: a reminder of how to write a project, a priority, people and labels, dates and times, repeats and reminders, and the Project list above it." src="images/quick-add-syntax-light.webp"></picture>
 
 Guests cannot add to the Inbox, so they should name a project, choose one in the list, or start from one. See [If you are a guest](If-you-are-a-guest#what-you-cannot-change).
 

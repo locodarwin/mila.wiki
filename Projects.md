@@ -1,4 +1,4 @@
-A project holds a body of work: its tasks, its statuses and its wiki. Projects belong to a workspace, and everyone in the workspace except guests sees all of them.
+A project holds a body of work: its tasks, its statuses, its wiki and its files. Projects belong to a workspace, and everyone in the workspace except guests sees all of them.
 
 ## Making a project
 
@@ -8,19 +8,21 @@ A project holds a body of work: its tasks, its statuses and its wiki. Projects b
 
 The Projects page lists each project with how many open tasks it has, with archived projects below.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/projects-dark.webp"><img alt="The Projects page: New project and From a template at the top, then each project with its icon and how many tasks are open, and the archived projects under Archived." src="images/projects-light.webp"></picture>
+
 To reorder projects in the sidebar, focus one and use `Alt+Up` and `Alt+Down`.
 
 The arrow beside Projects in the sidebar folds the list away, and each device remembers whether it is folded. The plus beside it opens the list again to add a project. A collapsed sidebar has no fold, and its lists always show.
 
 ## A project's menu
 
-Right-click a project in the sidebar, on the Projects page, or its name at the top of its own page, for Open, Open in a new tab, Open its wiki, Rename, Color and icon, Share with guests, Subscribe in a calendar app, Save as a template, Copy link, Archive and Delete. An archived project has Unarchive instead of Archive. You see only what your role lets you do. See [Right-click menus](Right-click-menus).
+Right-click a project in the sidebar, on the Projects page, or its name at the top of its own page, for Open, Open in a new tab, Open its wiki, Open its reports, Log time, Start a timer (or Stop the timer), Rename, Color and icon, Share with guests, Subscribe in a calendar app, Save as a template, Copy link, Archive and Delete. An archived project has Unarchive instead of Archive, and no reports or time. You see only what your role lets you do. See [Right-click menus](Right-click-menus).
 
 ## A project's page
 
 The header has the project's icon and color, its name, and its tools. Click the name to rename it. Click the icon to change the icon or color. A renamed project also renames its wiki's main page, and links to that page follow.
 
-A project has three tabs. Tasks shows its tasks, Project Wiki shows [its wiki](The-wiki), and Time shows [the time logged](Time-tracking#time-on-a-project-itself) on it, where you can log time to the project itself. It opens on whichever tab you had open last on this device.
+A project has four tabs. Tasks shows its tasks, Project Wiki shows [its wiki](The-wiki), Files shows [its files](Files), and Time shows [the time logged](Time-tracking#time-on-a-project-itself) on it, where you can log time to the project itself. It opens on whichever tab you had open last on this device.
 
 On the Tasks tab you also get:
 
@@ -31,7 +33,7 @@ On the Tasks tab you also get:
 - Save as a template. See [Templates](Templates)
 - Subscribe in a calendar app. See [Calendar feeds](Calendar-feeds)
 
-On either tab there are also:
+On every tab there are also:
 
 - Share with guests, for owners and admins in a shared workspace. See [People and roles](People-and-roles#sharing-a-project-with-a-guest)
 - Archive, which takes the project out of the sidebar and lists and keeps everything. See [The trash and the archive](The-trash-and-the-archive)
@@ -41,7 +43,11 @@ On either tab there are also:
 
 Each project has its own statuses, changed with Edit statuses at the top of the project. A new project starts with Backlog, To do, In progress, Done and Canceled.
 
-In the editor you can rename a status, change its kind, delete it, or add one. Every status belongs to one of five kinds: Backlog, To do, In progress, Done or Canceled. So you could have "Waiting on client" as a kind of In progress, or "Shipped" as a kind of Done.
+In the editor you can rename a status, change its kind, delete it, or add one.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/statuses-dark.webp"><img alt="Edit statuses open on the Roastery project: each status with its name, its kind and a delete button, and New status with its kind at the foot." src="images/statuses-light.webp"></picture>
+
+Every status belongs to one of five kinds: Backlog, To do, In progress, Done or Canceled. So you could have "Waiting on client" as a kind of In progress, or "Shipped" as a kind of Done.
 
 The kind decides what a status means:
 

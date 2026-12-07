@@ -13,6 +13,7 @@ A menu offers only what you may do. A guest, for example, does not see Move to o
 | A board column | Its heading, when the board's columns are statuses |
 | A comment | On a task |
 | A file | In a task's Files section |
+| A subtask | In its parent's Subtasks section, where it has the task's menu |
 | A file or folder in Files | In the list and the folders on the left, and the empty space around them |
 | A label | On a task's row |
 
@@ -20,7 +21,7 @@ A menu offers only what you may do. A guest, for example, does not see Move to o
 
 From the top:
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="images/context-menu-dark.webp"><img alt="A task&#x27;s right-click menu: Select, Open, Complete, Schedule, Add to My Day, Priority, Status, Labels, Assign, Move to, Start a timer, Duplicate, Copy link, Save as a template and Delete, with each one&#x27;s key." src="images/context-menu-light.webp"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/context-menu-dark.webp"><img alt="A task&#x27;s right-click menu: Select, Open, Complete, Schedule, Add to My Day, Priority, Status, Labels, Assign, Move to, Start a timer, Duplicate, Copy link, Copy or move to workspace, Save as a template and Delete, with each one&#x27;s key." src="images/context-menu-light.webp"></picture>
 
 - Select, which starts [selecting several tasks](Selecting-tasks), or Take out of the selection
 - Open
@@ -32,6 +33,7 @@ From the top:
 - Start a timer, or Stop the timer
 - Duplicate
 - Copy link
+- Copy or move to workspace, when you are a member of another workspace, which opens [Copy between your workspaces](Exports-and-imports#copying-between-your-workspaces) with this task chosen
 - Save as a template, which opens the task with the template dialog. See [Templates](Templates)
 - Delete
 
@@ -55,19 +57,23 @@ Duplicate makes a copy named like the view with "(copy)" after it. A copy of you
 
 ## A project's menu
 
-Open, Open in a new tab, Open its wiki, Rename, Color and icon, Share with guests, Subscribe in a calendar app, Save as a template, Copy link, Archive and Delete.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/project-menu-dark.webp"><img alt="The Roastery project&#x27;s right-click menu in the sidebar: Open, Open in a new tab, Open its wiki, Open its reports, Log time, Start a timer, Rename, Color and icon, Share with guests, Subscribe in a calendar app, Save as a template, Copy link, Archive and Delete." src="images/project-menu-light.webp"></picture>
 
-Color and icon lists the colors, then Choose an icon. An archived project has Unarchive in place of Archive. Delete asks nothing, and the message after it has Undo. See [Projects](Projects) and [The trash and the archive](The-trash-and-the-archive).
+Open, Open in a new tab, Open its wiki, Open its reports, Log time, Start a timer, Rename, Color and icon, Share with guests, Subscribe in a calendar app, Save as a template, Copy link, Archive and Delete.
+
+Log time opens the project's Time tab ready to log time to the project itself, and Start a timer times the project itself, not one of its tasks. While that timer runs, the item says Stop the timer. See [Time on a project itself](Time-tracking#time-on-a-project-itself).
+
+Color and icon lists the colors, then Choose an icon. An archived project has Unarchive in place of Archive, and no reports or time. Delete asks nothing, and the message after it has Undo. See [Projects](Projects) and [The trash and the archive](The-trash-and-the-archive).
 
 ## Other menus
 
 | Menu | Holds |
 |---|---|
-| A wiki page | Open, Open in a new tab, New page under it, Rename, Copy link, History, Save as a template, Delete. A wiki's main page has no Rename or Delete. See [The wiki](The-wiki) |
+| A wiki page | Open, Open in a new tab, New page under it, Rename, Copy link, History, Lock page or Unlock page, Save as a template, Copy or move to workspace, Delete. A wiki's main page has no Rename or Delete; a locked page's Rename and Delete say why they can't be done. See [The wiki](The-wiki#locking-a-page) |
 | A board column | New task here, Rename the status, Its kind, Move left, Move right, Delete the status. Deleting a status moves its tasks to another, with Undo. See [Statuses](Projects#statuses) |
 | A comment | Copy text, Copy link to the task, and on your own comments Edit and Delete. Admins and owners can delete others' comments. See [Comments](Comments) |
-| A file on a task | Open, Download, Copy link, Delete |
-| A file or folder in Files | A file's: Open, Download, Copy link, Attach to a task or page, Upload a new version, Rename, Move to, Delete. A folder's: Open, New folder inside, Upload here, Rename, Move to, Delete. See [Files](Files#folders-menus-and-deleting) |
+| A file on a task | Open, Download, Copy link, Save to Files, Delete |
+| A file or folder in Files | A file's: Open, Download, Copy link, Attach to a task or page, Upload a new version, Rename, Move to, Delete. A folder's: Open, New folder inside, Upload here, Rename, Move to, Delete. Several picked: Download, Copy links, Attach to a task or page, Move to, Delete. The empty space: New folder and Upload. See [Files](Files#folders-menus-and-deleting) |
 | A label | Take it off this task, and Edit the label, which opens Settings, Labels and fields |
 
 ## From the keyboard

@@ -4,7 +4,7 @@ You are never told about your own changes, and you only hear about tasks you can
 
 ## The bell
 
-The bell in the sidebar shows how many notifications you have not read. On a phone it is in the top bar. Opening one takes you to its task and marks it read. Mark all read clears the count.
+The bell in the sidebar shows how many notifications you have not read. On a phone it is in the top bar. Opening one takes you to its task or page and marks it read. Mark all read clears the count.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/notifications-dark.webp"><img alt="The notifications list open from the bell: teammates&#x27; comments, each with its task, what was said and when." src="images/notifications-light.webp"></picture>
 
@@ -18,9 +18,13 @@ Clearing is for good, on all your devices. It takes away only the notification, 
 
 When a workspace, project or task is deleted, its notifications go too, read or not. If it is restored from the trash, they come back.
 
+## Hiding read notifications
+
+Turn on Hide read, at the top of the list (or Hide read notifications, under The notification list in Settings, Notifications), to see only what you have not read. A notification you open stays in the list while you are on its task or page, and leaves when you go somewhere else or close the list. After Mark all read, the list empties when you close it. Nothing is deleted: turn it off and the read ones show again. With Hide read on, Show older goes back until it finds an unread notification, or up to 150 older ones, and says so when there are none.
+
 ## What reaches you, and where
 
-| Kind | When | App | Push | Email |
+| Kind | When | In the app | Push | Email |
 |---|---|---|---|---|
 | Mentions | Someone mentions you in a comment | Always | On | On |
 | Assigned to you | Someone gives you a task | On | On | Off |
@@ -33,9 +37,32 @@ When a workspace, project or task is deleted, its notifications go too, read or 
 | Automations | An [automation](Automations) tells you something, or one of yours stops | On | On | Off |
 | Accepted invites | Someone joins through your invite | On | Off | On |
 
-The table shows how things start. Tick or untick any box in Settings, Notifications, and it saves as you go. Mentions and reminders always show in the app, where the list is their record.
+The table shows how things start. Tick or untick any box in Settings, Notifications, and it saves as you go.
 
-Exports and imports also tell you in the app when they finish.
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/notification-settings-dark.webp"><img alt="Settings, Notifications: What reaches you, a row for each kind with boxes for In the app, Push and Email." src="images/notification-settings-light.webp"></picture>
+ Mentions and reminders always show in the app, where the list is their record.
+
+A few things are told only in the app, whatever the table says: an export or import finishing, a webhook of yours that Mila stopped or paused, or that became someone else's, and, for owners and admins, an account in the workspace that was turned into a [bot](Bots).
+
+## By workspace
+
+Some workspaces are tests, or old projects you no longer follow. Under By workspace, at the end of Settings, Notifications, each workspace you are in has one choice, and it saves as you go:
+
+| Choice | In the app | Push and email | Digest and weekly report |
+|---|---|---|---|
+| Everything | As chosen above | As chosen above | Included |
+| In the app only | In the list | None | Left out |
+| Nothing | None | None | Left out |
+
+Everything is where every workspace starts. In the app only puts what would have reached you by push or email in the bell's list instead, so you can catch up when you look. Reminders you set yourself still come as your choices for reminders say.
+
+Nothing silences the workspace, with two exceptions: reminders you set yourself come as your choices for reminders say, and the answer to something you asked for, an export or import finishing, still shows in the app. Due tasks are not reminders, so they stay quiet. The workspace menu shows a bell crossed out beside a workspace set to Nothing.
+
+The choice is yours alone: nobody else in the workspace sees it. Security emails about your account, such as a sign-in on a new device, always come, whatever you choose.
+
+## Your bots
+
+A [bot](Bots) gets no notifications, email or push. To hear when someone assigns one of your bots a task or mentions it, turn on Tell me about my bots' assignments and mentions. They then reach you as your own assignments and mentions do. It is off until you turn it on.
 
 ## Email
 

@@ -6,7 +6,7 @@ A task can have a start date, a due date, both, or neither. A due time can be ad
 
 Open the task and use its Schedule section. For a quicker way:
 
-- Choose the date button on a task's row. It offers today, tomorrow, next week, a date you pick, no date, and Add to My Day.
+- Choose the date button on a task's row, or the calendar button where it has no date. It offers Today, Tomorrow, Next week, No date, Pick a date, and Add to My Day.
 - On a phone, swipe a row to the left for the same choices.
 - Right-click a task and choose Schedule: Today, Tomorrow, Next week, No date, or Pick a date. See [Right-click menus](Right-click-menus).
 - To date several tasks at once, [select them](Selecting-tasks#dates) and choose Schedule in the bar. Its A day later and A week later move each task's own dates.
@@ -14,11 +14,13 @@ Open the task and use its Schedule section. For a quicker way:
 - With a task focused or open, the [command palette](Search-and-the-command-palette) has Due today, Due tomorrow and Clear the due date.
 - Drag it on a [calendar or timeline](Layouts).
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/schedule-picker-dark.webp"><img alt="The schedule chooser open from a task&#x27;s date on its row: Today, Tomorrow, Next week and No date, each with its day, Pick a date with Set, and Add to My Day." src="images/schedule-picker-light.webp"></picture>
+
 Dates and times show as you chose in [Preferences](Preferences), and due times follow the time zone shown in Settings, Notifications. Mila picks that zone up from your device.
 
 ## Repeats
 
-Open the task and choose from its Repeat menu:
+Open the task and choose from its Repeat menu, in the Schedule section:
 
 - Does not repeat
 - Every day
@@ -27,6 +29,8 @@ Open the task and choose from its Repeat menu:
 - Custom
 
 Custom repeats every so many days, weeks, months or years. Weeks can fall on the weekdays you pick. Months can fall on a day such as the second Tuesday, or the last day.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/repeat-custom-dark.webp"><img alt="A task&#x27;s Schedule section with Custom chosen in Repeat: every 2 weeks, on Monday and Thursday, an Until date, and Repeat after completion off." src="images/repeat-custom-light.webp"></picture>
 
 You can also type a repeat in [quick add](Quick-add#repeats), such as `every mon and thu`.
 

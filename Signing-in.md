@@ -18,6 +18,8 @@ An invitation stops working if it is canceled, or if the person who sent it can 
 1. On the sign-in page, type your address and choose Email me a sign-in link.
 2. Open the link in the email.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/sign-in-dark.webp"><img alt="The sign-in page: Sign in with a passkey at the top, then the email address field, Email me a sign-in link and Use my authenticator app." src="images/sign-in-light.webp"></picture>
+
 The link works once and expires after 15 minutes. You can ask for five links an hour. Past that, the page looks the same but no email goes out, so wait a while before trying again.
 
 The page gives the same answer whether or not the address has an account. If no email arrives, check that you typed the address you were invited with, and look in your spam folder.
@@ -94,7 +96,7 @@ While it is required, your only second step can't be removed, and neither can a 
 
 ### For admins
 
-Settings, Admin has two tabs, General and Sign-in. Sign-in holds Require a second step, People's second steps and, below them, Sign in with your organization (see [Setting it up](#setting-it-up)). Require a second step offers three choices: not required, required for admins, or required for everyone, with the days people have to set one up (1 to 90). Choose Save. Everyone it newly asks, who has none yet, is emailed, and their days begin then; every admin is emailed of the change. Saving it, and Reset, need a sign-in from the last 10 minutes. While signing in with your organization is on, the rule asks nothing of addresses at its domains, since they sign in with the organization; if it is turned off, their days begin at their next email link.
+Settings, Admin has four tabs: General, Sign-in, Email (the servers Mila sends email through and email to task's mailbox; see [Running Mila](Running-Mila#email)) and Bots. Sign-in holds Require a second step, People's second steps and, below them, Sign in with your organization (see [Setting it up](#setting-it-up)). Require a second step offers three choices: not required, required for admins, or required for everyone, with the days people have to set one up (1 to 90). Choose Save. Everyone it newly asks, who has none yet, is emailed, and their days begin then; every admin is emailed of the change. Saving it, and Reset, need a sign-in from the last 10 minutes. While signing in with your organization is on, the rule asks nothing of addresses at its domains, since they sign in with the organization; if it is turned off, their days begin at their next email link.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/admin-sign-in-dark.webp"><img alt="Settings, Admin, Sign-in, with who must use a second step and everyone&#x27;s" src="images/admin-sign-in-light.webp"></picture>
 
@@ -106,7 +108,9 @@ If the admins themselves are locked out, someone at the server can run `mila use
 
 If your Mila's admins have set it up, the sign-in page has a button with your organization's name, such as Sign in with Okta, above the email link. It takes you to your organization's sign-in (Okta, Microsoft Entra ID, Google Workspace, Authentik or another) and back to Mila, signed in, to the page you were going to. Your organization's own sign-in, with whatever it asks of you, is all Mila asks for.
 
-It works for people already on this Mila with an address at your organization's domains: your organization gives Mila your email address, and Mila signs in whoever here has it. If nobody does, the page says to ask someone here to invite you. If your organization hasn't verified your address, it says that instead. An address anywhere else is told to use the email link.
+It works for people already on this Mila with an address at your organization's domains: your organization gives Mila your email address, and Mila finds whoever here has it. If nobody does, the page says to ask someone here to invite you. If your organization hasn't verified your address, it says that instead. An address anywhere else is told to use the email link.
+
+Your organization also tells Mila which of its accounts you are. Your first sign-in with the button links your account here to your account there, and from then on only that account signs in to it, so someone else there who changes their address to yours, or is given it after you leave, can't. If the page says your Mila account signs in with another account at your organization, or that your account there signs in to another account here, ask an admin of this Mila: it happens when your account there was made anew, or your address belonged to someone else before you. People's second steps, under Settings, Admin, Sign-in, shows who is linked, and Unlink beside someone removes the link, so their next sign-in with the button links it again; make sure the right person signs in first. Unlink takes a second click, needs a sign-in from the last 10 minutes, and goes in both of your security logs. Whoever runs the server can do the same with `mila user unlink-organization` and the address. A new issuer or client ID starts afresh, each account linked again at its next sign-in.
 
 An address at your organization's domain signs in with the button only: ask for an email link, use a passkey, or type an authenticator app's code, and the page says to use the button. An invitation to such an address makes your account and then points you to the button. A sign-in with the button lasts at most 7 days, and the desktop app signed in through it ends with it, so when your organization turns you off, your access to Mila ends within a week. Your address can't be changed into or out of the domains here while it is on. API tokens keep working; when someone leaves, an admin removes their tokens, or them, in Mila. Guests and people with an address elsewhere keep the email link, passkeys and their authenticator apps.
 
@@ -141,11 +145,16 @@ Some actions need a sign-in from the last 10 minutes:
 - adding or removing a passkey, an authenticator app, a security key or recovery codes
 - changing your email address
 - deleting your account
-- making a calendar feed or an API token
+- making a calendar feed or an API token, or letting a token reach more workspaces
+- making a token for one of your [bots](Bots), a bot with its first token, or letting a bot's token reach more workspaces
 - adding a webhook, giving it a new signing secret, or turning it back on
 - making an email-to-task address, giving it a new one, or adding senders to it
 - signing in the [desktop app](The-desktop-app)
-- making someone an instance admin
+- making someone an instance admin, or signing someone out everywhere
+- changing the second step rule, or resetting someone's second step
+- unlinking someone from their account at your organization
+- changing the email servers in Settings, Admin, Email
+- giving a bot to another owner, or turning an account into a bot
 
 If your account has a passkey, that sign-in must have been with a passkey, your organization's button, or an email link and your second step. A sign-in with only your authenticator app's code never counts here, passkey or not: sign in again with the email link or a passkey.
 
@@ -159,17 +168,19 @@ Signing out deletes this device's copy of your workspaces and the files kept for
 
 Changes that have not been sent yet are deleted with it. Mila tries to send them first, and if it cannot, it says how many there are and offers Sign out anyway.
 
-If your session ends while Mila is open, from another device or because it ran out, the device's copy is deleted the same way. Your unsent changes alone stay on the device. Mila tells you how many, and sends them when you sign in again. If someone else signs in on that browser instead, they are deleted.
+If your session ends, from another device, by an admin signing you out everywhere, or because it ran out, the device's copy is deleted the same way: at once if Mila is open there, or else the next time Mila or its sign-in page opens there and reaches the server. Opened without a connection, Mila keeps working from the copy until then. Your unsent changes alone stay on the device. Mila tells you how many, and sends them when you sign in again. If someone else signs in on that browser instead, they are deleted.
 
 ## Seeing where you are signed in
 
-Settings, Security lists your signed-in devices, with when each was last active and from what address. Sign out beside a device ends its session at once.
+Settings, Security lists your signed-in devices, with when each was last active and from what address. Sign out beside a device ends its session at once, and that device deletes its copy as soon as Mila there hears of it.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/security-devices-dark.webp"><img alt="Settings, Security: your signed-in devices with Sign out beside each, and Recent activity below them." src="images/security-devices-light.webp"></picture>
 
 Recent activity on the same page lists sign-ins and changes to how you sign in, for the past year. A sign-in from a browser you have not used before is also emailed to you. If something there was not you, sign that device out.
 
 The [desktop app](The-desktop-app) shows in the list like any other device.
 
-If an instance admin signs you out everywhere, every session ends at once. So do your API tokens, calendar feeds and email-to-task addresses, any change of address or sign-in link you had asked for, your passkeys and your second step. Mila emails you to say so. Sign in again with an email link, then add your passkeys and second step again.
+If an instance admin signs you out everywhere, every session ends at once. So do your API tokens and your [bots](Bots)' tokens, calendar feeds and email-to-task addresses, any change of address or sign-in link you had asked for, your passkeys and your second step. Mila emails you to say so. Sign in again with an email link, then add your passkeys and second step again.
 
 ## Your name, picture and address
 

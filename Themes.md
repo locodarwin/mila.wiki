@@ -33,6 +33,8 @@ Themes made from High contrast aim for AAA, the stricter contrast goal. One that
 
 ## Editing a theme
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/theme-editor-dark.webp"><img alt="The theme editor: the parts on the left, the preview in the middle, and the Pages part&#x27;s settings on the right with their contrast." src="images/theme-editor-light.webp"></picture>
+
 The editor lists the theme's parts on the left: surfaces, text, borders, the accent, status and priority, label colors, charts, the sidebar, lists, cards, buttons, fields, menus, the focus ring, shadows, corners, type, pages, spacing and motion.
 
 The preview in the middle shows the part you are editing in your theme. Whole app shows all of it, and Light, Dark or Side by side chooses the scheme. On a smaller screen the preview sits on top, and Hide preview folds it away.
@@ -75,13 +77,15 @@ Deleting a theme shows Undo, which brings it back as it was, in use if it was.
 
 A shared workspace can offer themes to everyone in it, guests too. Nobody is switched to one. They show in the theme picker under the workspace's name, and on a page of their own, Settings, Workspace themes, for the workspace picked under Workspace in Settings.
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/workspace-themes-dark.webp"><img alt="Settings, Workspace themes: the themes Bright Anvil Coffee Roasters offers, each with Use and More, and one suggested to everyone." src="images/workspace-themes-light.webp"></picture>
+
 Use one, or Duplicate it to make a copy of your own to change. A copy no longer follows the workspace.
 
 ### Publishing
 
 Owners and admins publish one of their own themes under a name of its own in the workspace, up to 10. A theme whose text or focus ring would be under 3:1 on the page cannot be published.
 
-When they change their theme, Update from it in More changes the workspace's copy for everyone using it. More also has Rename and Unpublish.
+When they change their theme, Update from, followed by their theme's name, in More, changes the workspace's copy for everyone using it. More also has Rename and Unpublish.
 
 ### Suggesting
 

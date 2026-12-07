@@ -62,6 +62,7 @@
 - [The trash and the archive](The-trash-and-the-archive)
 - [Calendar feeds](Calendar-feeds)
 - [API tokens and webhooks](API-tokens-and-webhooks)
+- [Bots](Bots)
 - [Your account and backups](Your-account-and-backups)
 
 ### Running Mila
@@ -72,7 +73,19 @@ Scripts and other programs can use Mila's API. The reference is in the app at `/
 
 ## How this guide writes things
 
-Names of screens and buttons are written as the app shows them. "Settings, Preferences" means the Preferences page in Settings. Settings lists its pages in three sections: You; Workspace, for the workspace picked at its head; and This Mila, for instance admins. Each page has an icon beside its name. Picking a workspace there changes only Settings, not the workspace you have open. Your name at the foot of the sidebar opens Settings, and on a phone so does the gear in the top bar.
+Names of screens and buttons are written as the app shows them. "Settings, Preferences" means the Preferences page in Settings. Your name at the foot of the sidebar opens Settings, and on a phone so does the gear in the top bar.
+
+Settings lists its pages in three sections, each page with an icon beside its name:
+
+- You: your profile, appearance, preferences, keyboard, notifications, security, API tokens and bots.
+- Workspace: the pages of the workspace picked in the menu beside that heading. Those under For everyone in it, such as People, Labels and fields, and Automations, change the workspace for all its people. Those under Just yours, such as Calendar feeds and Email to task, are your own in that workspace.
+- This Mila: Import and export, for everyone, and Admin, for the people who run this Mila.
+
+Which pages you see depends on your role. A guest sees fewer.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/settings-dark.webp"><img alt="Settings: the rail on the left with the You, Workspace and This Mila sections and a workspace picked beside the Workspace heading, and the workspace&#x27;s General page beside it." src="images/settings-light.webp"></picture>
+
+Picking a workspace there changes only Settings, not the workspace you have open. It lasts while you move between Settings' pages, and each time you open Settings from elsewhere it starts on the workspace you have open. A workspace's page names the workspace under the Settings heading. When it is not the one you have open, a line says so, with a button that shows the same page for yours.
 
 Keys are shown as they come out of the box. You can change most of them in Settings, Keyboard, and a setting there turns off the single keys that work anywhere, so yours may differ. The app always shows your own keys, and the rest of this guide does not repeat this. `Ctrl` means `Cmd` on a Mac. `g` then `i` means press `g`, let go, and press `i`.
 

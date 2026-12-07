@@ -1,10 +1,12 @@
 Email to task gives you private addresses that turn email into tasks. Forward a message to one, or write to it yourself, and it becomes a task within a minute or so.
 
-It is in Settings, Email to task, for the workspace picked under Workspace in Settings. If the page says the server has no mailbox set up to receive email, whoever runs your Mila has not turned it on. See [Running Mila](Running-Mila#email).
+It is in Settings, Email to task, for the workspace picked under Workspace in Settings. If the page says the server has no mailbox set up to receive email, no mailbox is in use: an instance admin sets one up in Settings, Admin, Email. See [Running Mila](Running-Mila#email).
 
 ## Your addresses
 
 Choose New address to make one. It shows as a card with the address, and Copy beside it.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/email-to-task-dark.webp"><img alt="Settings, Email to task: an address card with Copy, where its tasks go, Assign them to me and Accept mail from, and Recent mail below." src="images/email-to-task-light.webp"></picture>
 
 Each address has its own settings, saved as you change them:
 

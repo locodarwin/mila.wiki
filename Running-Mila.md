@@ -22,6 +22,11 @@ Mila sends sign-in links, invitations, reminders and the daily digest through an
 
 Given a mailbox it can read over IMAP, Mila can also turn email into tasks. Without one, Settings, Email to task says the server has no mailbox. See [Email to task](Email-to-task).
 
+An instance admin can set both up in Settings, Admin, Email, as profiles: sending ones for the SMTP server, receiving ones for the mailbox. One of each is in use, and choosing another takes effect at once, with no restart. The server log can be the sending one, writing each email to the log instead, and Turn off email to task stops reading any mailbox.
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="images/admin-email-dark.webp"><img alt="Settings, Admin, Email: the sending profiles with the one in use marked, the receiving profiles, and Export and import." src="images/admin-email-light.webp"></picture>
+ Check signs in to a profile's server without sending or reading anything, and Send a test emails you through a sending profile. Passwords are kept sealed and never shown again; leave the field empty to keep the one saved, which goes only to the host and user name it was saved with. A token a service takes as both user name and password (Postmark's) is kept only as the password, and the user name shows as Same as the password. A Microsoft sign-in goes only with the mailbox and app it was made for, and the mailbox in use can't be disconnected. When Check fails it says which step did, in plain words, and passes on only what a mail server itself answered; checks and tests are limited to ten a minute. Export every profile saves them as a file without their passwords, and Import profiles adds a file's profiles beside the ones there, each needing its password before it can be used. Settings the server was started with show as Server settings, read-only, in use until you choose another. Every change needs a sign-in from the last 10 minutes and goes in your security log.
+
 ## More
 
 [`docs/self-hosting.md`](https://github.com/locodarwin/mila/blob/main/docs/self-hosting.md) has the steps: installing, email, email to task, backups, upgrades and settings.
