@@ -38,11 +38,12 @@ Admins manage members and guests. Only an owner can change or remove another adm
 
 A workspace always keeps at least one owner. To step down, make someone else an owner first.
 
-Separately, someone running the Mila server can be an instance admin. That role covers the server, whatever their workspace roles. Instance admins have Settings, Admin, under This Mila, with four tabs:
+Separately, someone running the Mila server can be an instance admin. That role covers the server, whatever their workspace roles. Instance admins have Settings, Admin, under This Mila, with five tabs:
 
 - General: this Mila's version, email and backups, the room for files, every account, and open invitations. See [Your account and backups](Your-account-and-backups).
 - Sign-in: second steps, and signing in with your organization. See [For admins](Signing-in#for-admins).
 - Email: the servers Mila sends email through and the mailbox email to task reads. See [Running Mila](Running-Mila#email).
+- Editing: which editor for Word and Excel files this Mila offers in the browser, if any, installing WordCraft and GridCraft, and testing Collabora. See [Running Mila](Running-Mila#word-and-excel-editing).
 - Bots: every bot on this Mila. See [Bots](Bots#for-instance-admins).
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/admin-general-dark.webp"><img alt="Settings, Admin, General: this Mila&#x27;s state and backups, the room for files, and the accounts, each with its Admin switch and Sign out everywhere." src="images/admin-general-light.webp"></picture>
