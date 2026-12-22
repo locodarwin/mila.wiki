@@ -50,14 +50,14 @@ Separately, someone running the Mila server can be an instance admin. That role 
 
 On Settings, Admin, General, the Admin switch beside an account makes that person an instance admin. Turning it on needs a sign-in from the last 10 minutes, with a passkey if you have one. See [Signing in again for sensitive changes](Signing-in#signing-in-again-for-sensitive-changes).
 
-Sign out everywhere, beside an account, takes a second click to confirm. It ends that person's sessions on every device, their API tokens and their bots' tokens, calendar feeds and email-to-task addresses, and any change of address or sign-in link they had asked for, and it removes their passkeys. Each of their devices deletes its copy of their workspaces as soon as Mila there reaches the server. They are emailed, and sign in again with an email link. Use it when an account may be in someone else's hands.
+Sign out everywhere, beside an account, takes a second click to confirm. It ends that person's sessions on every device, their API tokens and their bots' tokens, calendar feeds and email-to-task addresses, and any change of address or sign-in link they had asked for, and it removes their passkeys. It cancels the invitations they sent that nobody has accepted, pauses the webhooks they set up (an owner or admin of the workspace turns each back on), and forgets the browsers they signed in on, so each sign-in after is a new device. Each of their devices deletes its copy of their workspaces as soon as Mila there reaches the server. They are emailed, and sign in again with an email link. Use it when an account may be in someone else's hands.
 
 ## Inviting someone
 
 1. Go to Settings, People, for the workspace picked under Workspace in Settings, and find Invite people.
 2. Type their email address, choose a role and choose Send invitation.
 
-The invitation expires after 7 days. Open invitations are listed below the form, with a Cancel button. A workspace can have 50 waiting.
+The invitation expires after 7 days. Open invitations are listed below the form, with a Cancel button. A workspace can have 50 waiting. Inviting someone as an owner or an admin needs a sign-in from the last 10 minutes.
 
 A person with no account gets one when they accept. See [Getting an account](Signing-in#getting-an-account). If Mila has no email set up, the invitation goes to the server's log instead of to an inbox, so ask whoever runs it.
 
@@ -69,7 +69,7 @@ You get an Accepted invites notification when someone joins through your invitat
 
 ## Changing roles and removing people
 
-Settings, People lists the members with their names, addresses, roles, and when they joined. Choose a new role beside a person, or remove them, as far as your own role allows.
+Settings, People lists the members with their names, addresses, roles, and when they joined. Choose a new role beside a person, or remove them, as far as your own role allows. Both need a sign-in from the last 10 minutes (see [Signing in again for sensitive changes](Signing-in#signing-in-again-for-sensitive-changes)), so that someone who gets hold of a signed-in device can't demote or remove the other owners. If yours is older, the message offers Sign in again.
 
 Changing a role to or from guest makes that person's devices load the workspace afresh. A guest who becomes a member loses their list of shared projects, since members see them all. If they become a guest again, they start with none. A member who becomes a guest loses their email-to-task addresses and exports for the workspace, and automations that run as them stop.
 
@@ -126,7 +126,7 @@ A person only ever hears about tasks they can see. Mentioning someone who cannot
 
 Rename a workspace at the top of Settings, General, for the workspace picked under Workspace in Settings.
 
-Owners can delete a shared workspace, at the end of the same page, with a second click to confirm. This removes it for everyone in it. It does not go to the trash, and the app has no way to bring it back. An [export](Exports-and-imports) first gives you a copy.
+Owners can delete a shared workspace, at the end of the same page, with a second click to confirm. It needs a sign-in from the last 10 minutes. This removes it for everyone in it. It does not go to the trash, and the app has no way to bring it back. An [export](Exports-and-imports) first gives you a copy.
 
 A personal workspace cannot be deleted while its account exists.
 

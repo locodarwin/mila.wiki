@@ -2,7 +2,7 @@ Files keeps the documents, pictures and other files your work needs, in folders:
 
 ## Workspace Files and each project's
 
-The workspace's files are under Workspace Files in the sidebar, or `g` then `f`. Each project's are on its Files tab, beside its Tasks and Project Wiki tabs.
+The workspace's files are under Workspace Files in the sidebar, or `g` then `f`. On a phone, they are under Files in the Browse tab. Each project's are on its Files tab, beside its Tasks and Project Wiki tabs.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/files-dark.webp"><img alt="Workspace Files: the folders on the left, and the workspace&#x27;s files with what uses them, when they changed, who changed them and their size." src="images/files-light.webp"></picture>
 
@@ -30,7 +30,7 @@ Do this for the other files with taken names answers once for the rest of the up
 
 ## Folders, menus and deleting
 
-New folder makes a folder where you are. Each folder and file has a menu: right-click it, press `Shift+F10` or the Menu key on it, or hold a finger on it. The folders on the left have the same menu as the list.
+New folder makes a folder where you are. Each folder and file has a menu: right-click it, press `Shift+F10` or the Menu key on it, or hold a finger on it (on a phone, a file's More button opens it too). The folders on the left have the same menu as the list.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/files-menu-dark.webp"><img alt="A file&#x27;s right-click menu in Workspace Files: Open, Download, Copy link, Attach to a task or page, Upload a new version, Rename, Move to and Delete." src="images/files-menu-light.webp"></picture>
 
@@ -44,6 +44,8 @@ New folder makes a folder where you are. Each folder and file has a menu: right-
 Copy link gives an address that opens the file for anyone who can already see it. Mila has no public links to files. Upload a new version replaces the file from your computer, keeping its name; the tasks and pages that use it show the new version.
 
 Tick the boxes beside files and folders to act on several at once, from the bar above the list or the menu of any ticked one: Download, Copy links, Attach to a task or page, Move to and Delete.
+
+On a phone, choose Select from More at the top of Files, or from a file's menu, then tap the files and folders you want. The bar at the bottom downloads, moves or deletes them, and its More attaches them or copies their links. The cross at the top ends selecting.
 
 Deleting a folder takes what it holds with it, and a message offers Undo. Deleted folders and files wait in the trash for 30 days, where Restore brings a folder back with what it held. A file that a task or page uses asks first, since they will show it as deleted. See [The trash and the archive](The-trash-and-the-archive).
 
@@ -65,7 +67,7 @@ Tasks and pages link to a file, not to its place, so they keep it wherever it go
 
 ## Opening a file
 
-A file opens in Mila, with its details beside it: its kind, when it was added and changed and by whom, its folder, the tasks and pages that use it, and its versions. On a phone they are behind About this file.
+A file opens in Mila, with its details beside it: its kind, when it was added and changed and by whom, its folder, the tasks and pages that use it, and its versions. On a phone the file fills the screen: More at the top holds Download, Copy link, checking out and in, Attach, Upload a new version, Rename, Move to and Delete, and Versions and details brings up the rest from the bottom of the screen.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/file-viewer-dark.webp"><img alt="A PDF open in Files: pages and zoom above it, and its details, where it is used and its versions beside it." src="images/file-viewer-light.webp"></picture>
 
@@ -131,6 +133,8 @@ A task or a wiki page can link to files in Files. A linked file always shows its
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/file-attach-dark.webp"><img alt="Attach to a task or page, from a file&#x27;s menu: a search for the task or page by words in its title, with the matches listed." src="images/file-attach-light.webp"></picture>
 
 A task's own attachments, added with Add a file in its Files section, stay with the task. Save to Files, in an attachment's menu, puts a copy in the task's project's files, or Workspace Files for a task in the Inbox. The two share the stored file.
+
+A picture attached to a task opens over the page, with Download beside its name; Escape, Close or a click outside the picture takes you back to the task. In a browser, Ctrl-click (or the middle button) opens it in a tab of its own instead. Other attachments download.
 
 ## Finding a file
 

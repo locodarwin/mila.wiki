@@ -21,6 +21,8 @@ On the Projects page, choose From a template beside the new project's name, or s
 
 The task with the earliest date lands on the start date, and every other date moves with it.
 
+On a phone, From a template is under the plus beside Projects, in the Browse tab.
+
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/new-from-template-dark.webp"><img alt="New project from a template, with Seasonal blend launch picked: the new project&#x27;s name, its start date, and where its dated tasks will land." src="images/new-from-template-light.webp"></picture>
 
 The new project's saved views are yours alone at first. [Share them](Saved-views#sharing-a-view) as you would any view. Labels the template uses that the workspace no longer has are made again.

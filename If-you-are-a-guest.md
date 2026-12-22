@@ -10,7 +10,7 @@ Your account also comes with a Personal workspace, yours alone. The menu at the 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/guest-projects-dark.webp"><img alt="Mila as a guest sees it: the sidebar with no Inbox or Workspace Wiki, and Projects listing only the projects shared with them." src="images/guest-projects-light.webp"></picture>
 
-- The projects shared with you, with their tasks, statuses, wikis and files.
+- The projects shared with you, with their tasks, statuses, wikis and files. On a phone, they are in the Browse tab.
 - The workspace's labels, custom fields and shared saved views, as far as they apply to those projects.
 - Names and pictures of the workspace's members and admins and owners.
 - Other guests, only when you share a project with them.

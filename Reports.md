@@ -1,4 +1,4 @@
-Reports, in the sidebar, shows how work is going, in three tabs: Project status, Workload, and Throughput and cycle time. Your device works them out from the tasks it holds, so they work offline and count only the tasks you can see. A guest's reports cover the projects shared with them.
+Reports, in the sidebar, or in the Browse tab on a phone, shows how work is going, in three tabs: Project status, Workload, and Throughput and cycle time. Your device works them out from the tasks it holds, so they work offline and count only the tasks you can see. A guest's reports cover the projects shared with them.
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/reports-dark.webp"><img alt="The Reports page on Project status: tiles for open, done, overdue and due soon; a burnup of all tasks and those done by week; where the open work is by kind of status; and the overdue tasks that need attention." src="images/reports-light.webp"></picture>
 

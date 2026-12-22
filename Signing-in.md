@@ -20,7 +20,7 @@ An invitation stops working if it is canceled, or if the person who sent it can 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="images/sign-in-dark.webp"><img alt="The sign-in page: Sign in with a passkey at the top, then the email address field, Email me a sign-in link and Use my authenticator app." src="images/sign-in-light.webp"></picture>
 
-The link works once and expires after 15 minutes. You can ask for five links an hour. Past that, the page looks the same but no email goes out, so wait a while before trying again.
+The link works once and expires after 15 minutes. Five links an hour go to an address, and the fifth says it is the last. Past that, the page looks the same but no email goes out, so wait a while before trying again. A browser you have signed in on before has five links an hour of its own, so someone else asking for links with your address can't keep you from signing in there.
 
 The page gives the same answer whether or not the address has an account. If no email arrives, check that you typed the address you were invited with, and look in your spam folder.
 
@@ -30,7 +30,7 @@ If the browser is already signed in to a different account, the page asks "Switc
 
 ## Passkeys
 
-A passkey lets a device sign you in with your fingerprint, face or screen lock. Once you have one, Sign in with a passkey shows on the sign-in page.
+A passkey lets a device sign you in with your fingerprint, face or screen lock. Once you have one, Sign in with a passkey shows on the sign-in page. A passkey always checks it's you this way, so a security key used as a passkey needs a PIN: one with no PIN can't be added or sign in until you sign in with an email link and set a PIN on the key.
 
 To add one, go to Settings, Security and choose Add a passkey. The same page lets you rename or remove your passkeys. Removing one takes a second click to confirm, needs a recent sign-in (see [Signing in again for sensitive changes](#signing-in-again-for-sensitive-changes)), and sends you an email saying it is gone.
 
@@ -125,7 +125,7 @@ Instance admins set it up in Settings, Admin, Sign-in:
 1. At the provider, make a web app that signs in with OpenID Connect, with the sign-in address shown on the page (Copy copies it) as its redirect address.
 2. Choose the provider, and fill in the issuer, the client ID and the client secret the provider gave. The button's words start as Sign in with and the provider's name; change them if you like.
 3. Under Email addresses at, enter your organization's domain, or several separated by commas. At least one: only addresses there sign in this way.
-4. Choose Try signing in. A new tab goes through the whole sign-in without saving anything, and says whom the provider signed in and who that is on this Mila. If something is wrong, it says what: a wrong secret, an issuer that doesn't match, an address the provider hasn't verified.
+4. Choose Try signing in. A new tab goes through the whole sign-in without saving anything, and says whom the provider signed in and who that is on this Mila. If something is wrong, it says what: a wrong secret, an issuer that doesn't match, an address the provider hasn't verified, a provider inside the server's own network (which whoever runs the server allows with `MILA_OIDC_ALLOW_PRIVATE`).
 5. Choose Save. It asks for a try of the same provider, issuer, client ID, secret and domains that worked within the hour, and if your own address is at one of the domains, a try as yourself, so a mistake can't lock anyone out. Changing only the button's words needs no new try.
 
 Trying and saving need a sign-in from the last 10 minutes. Once it is on, or its domains change, people at the domains who were signed in by email link or passkey are signed out, and every admin is emailed when it is turned on or off, or its issuer, client ID or domains change.
@@ -151,6 +151,7 @@ Some actions need a sign-in from the last 10 minutes:
 - making an email-to-task address, giving it a new one, or adding senders to it
 - signing in the [desktop app](The-desktop-app)
 - making someone an instance admin, or signing someone out everywhere
+- changing someone's role in a workspace, removing someone from it, inviting someone as an owner or an admin, or deleting a workspace
 - changing the second step rule, or resetting someone's second step
 - unlinking someone from their account at your organization
 - changing the email servers in Settings, Admin, Email
@@ -180,13 +181,15 @@ Recent activity on the same page lists sign-ins and changes to how you sign in, 
 
 The [desktop app](The-desktop-app) shows in the list like any other device.
 
-If an instance admin signs you out everywhere, every session ends at once. So do your API tokens and your [bots](Bots)' tokens, calendar feeds and email-to-task addresses, any change of address or sign-in link you had asked for, your passkeys and your second step. Mila emails you to say so. Sign in again with an email link, then add your passkeys and second step again.
+If an instance admin signs you out everywhere, every session ends at once. So do your API tokens and your [bots](Bots)' tokens, calendar feeds and email-to-task addresses, any change of address or sign-in link you had asked for, any app's sign-in you said yes to that it hasn't finished, your passkeys and your second step. Invitations you sent that nobody has accepted yet are canceled, the webhooks you set up are paused until someone turns them back on, and the browsers you signed in on before count as new ones, so your next sign-in on each is emailed to you. Mila emails you to say so. Sign in again with an email link, then add your passkeys and second step again.
 
 ## Your name, picture and address
 
 Settings, Profile holds your name and picture. Your picture can be chosen, dropped or pasted, and you crop it before it is saved. Changing it needs a connection.
 
-To change your email address, type the new one under Email address and choose Send link. Open the link sent to the new address within 24 hours. Until you do, nothing changes, so a mistyped address cannot lock you out. Mila tells your old address about the change.
+To change your email address, type the new one under Email address and choose Send link. Open the link sent to the new address within 24 hours, in a browser signed in to your account (if it isn't, the page asks you to sign in first). The page names your account and the new address; choose the button to confirm. Until you do, nothing changes, so a mistyped address cannot lock you out. Mila tells your old address about the change.
+
+Opened anywhere else, the link changes nothing: signed out it asks for a sign-in, and signed in to another account it says the link isn't for that account. So someone who asks for a link to your address can't put their account on it, and a mail program that opens links to check them can't use it up. The email names the account by its current address, so you can tell whether it's yours.
 
 The link works only while the session that asked for it lasts. If you sign out on that device, or sign it out from Settings, Security, the link stops working, and you ask for a new one.
 
